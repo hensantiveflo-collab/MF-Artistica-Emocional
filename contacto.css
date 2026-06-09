@@ -1,0 +1,104 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(
+    135deg,
+    #f8f9fb,
+    #dff6ff,
+    #fff3b0
+    );
+}
+
+
+.layout{
+    display:flex;
+    gap:30px;
+    padding:20px;
+}
+
+
+.sidebar{
+    width:280px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    height:200vh;
+}
+
+.sidebar h2{
+    font-size:40px;
+    color:#777;
+    margin-bottom:40px;
+}
+
+.sidebar a{
+    display:block;
+    text-decoration:none;
+    color:#666;
+    font-size:28px;
+    font-weight:bold;
+    padding:18px 20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#dff6ff;
+    color:#c86dd7;
+    transform:translateX(5px);
+}
+
+.contenido{
+    flex:1;
+}
+
+.contacto{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    max-width:700px;
+    margin:auto;
+}
+
+.contacto h1{
+    font-size:45px;
+    color:#333;
+    margin-bottom:20px;
+}
+
+.contacto p{
+    font-size:20px;
+    color:#555;
+    line-height:1.6;
+}
+
+.boton-contacto{
+    display:block;
+    background:#dff6ff;
+    padding:15px;
+    margin-top:15px;
+    border-radius:15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton-contacto:hover{
+    background:#fff3b0;
+    transform:translateY(-4px);
+}
+
+footer{
+    margin-top:30px;
+    text-align:center;
+    color:#555;
+}
+.contenido h1 {
+   font-size: 45px;
+   color: #8f77c9;
+   margin-bottom: 20px;
+}

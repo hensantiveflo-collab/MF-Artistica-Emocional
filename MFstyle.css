@@ -1,0 +1,165 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(
+    135deg,
+    #f8f9fb,
+    #dff6ff,
+    #fff3b0
+    );
+
+}
+
+
+.contenido{
+   flex: 1;
+   padding: 20px;
+}
+
+.contenido h1{
+   text-align: center;
+   margin-bottom: 30px;
+}
+
+.contenedor-productos{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 25px;
+   justify-content: center;
+}
+
+.productos{
+   background: white;
+   width: 220px;
+   padding: 15px;
+   border-radius: 15px;
+   box-shadow: 0 4px 15px (0,0,0,0.08);
+   transition: 0.3s;
+   text-align: center;
+}
+
+.productos:hover{
+   transform: translateY(-5px);
+}
+
+.productos img{
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+   border-radius: 12px;
+}
+
+.productos h2{
+   margin: 10px 0;
+}
+
+.productos p{
+   color: #bdefff;
+}
+
+.contenedor-productos{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+padding:20px;
+}
+
+
+.productos{
+position:relative;
+width:220px;
+height:280px;
+overflow:hidden;
+border-radius:12px;
+cursor:pointer;
+}
+
+
+.productos img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.4s;
+border-radius:12px;
+}
+
+
+.info{
+position:absolute;
+bottom:-100%;
+left:0;
+width:100%;
+background:rgba(0,0,0,0.7);
+color:white;
+padding:20px;
+text-align:center;
+transition:0.4s;
+box-sizing:border-box;
+}
+
+.productos:hover .info{
+bottom:0;
+}
+
+
+.productos:hover img{
+transform:scale(1.05);
+}
+
+
+.info h2{
+font-size:18px;
+margin-bottom:10px;
+}
+
+.info p{
+font-size:14px;
+}
+
+.layout{
+   display: flex;
+   gap: 30px;
+   align-items: flex-start;
+}
+
+.sidebar{
+    width:200px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    height:160vh;
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar h2{
+    font-size:40px;
+    color:#777;
+    margin-bottom:40px;
+}
+
+.sidebar a{
+    display:block;
+    text-decoration:none;
+    color:#666;
+    font-size:28px;
+    font-weight:bold;
+    padding:18px 20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#dff6ff;
+    color:#c86dd7;
+    transform:translateX(5px);
+}
+
+.contenido h1{
+   font-size: 45px;
+   color: #8f77c9;
+   margin-bottom: 20px;
+}
